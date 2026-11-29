@@ -1804,5 +1804,19 @@
       "cpp": "std::vector<int> asteroidCollision(std::vector<int>& asteroids) {\n    std::vector<int> result;\n    for (int x : asteroids) {\n        if (x > 0) {\n            result.push_back(x);\n            continue;\n        }\n        while (!result.empty() && 0 < result.back() && result.back() < -x) {\n            result.pop_back();\n        }\n        if (!result.empty() && 0 < result.back()) {\n            if (result.back() == -x)\n                result.pop_back();\n            continue;\n        }\n        result.push_back(x);\n    }\n    return result;\n}",
       "rust": "fn asteroid_collision(asteroids: &[i32]) -> Vec<i32> {\n    let mut result: Vec<i32> = Vec::new();\n    for &x in asteroids {\n        if x > 0 {\n            result.push(x);\n            continue;\n        }\n        while let Some(&top) = result.last() {\n            if 0 < top && top < -x {\n                result.pop();\n            } else {\n                break;\n            }\n        }\n        if let Some(&top) = result.last() {\n            if top > 0 {\n                if top == -x {\n                    result.pop();\n                }\n                continue;\n            }\n        }\n        result.push(x);\n    }\n    result\n}"
     }
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Boats to Save People",
+    "category": "two pointers",
+    "time_complexity": "O(n log n)",
+    "space_complexity": "O(n)",
+    "explanation": "The dominant cost is the call to people.sort(), which takes O(n log n) time. After sorting, the two-pointer loop moves right down by one every iteration, so it runs at most n times and adds only O(n), which the sort outweighs. You might be tempted to answer O(n) because the main loop is linear, but that ignores the sort that runs first. For space, the stable sort (Timsort in Python, std::stable_sort in C++, slice::sort in Rust) uses an O(n) merge buffer, even though the pointers themselves need only constant extra space.",
+    "source_url": "https://github.com/kamyu104/LeetCode-Solutions/blob/master/Python/boats-to-save-people.py",
+    "implementations": {
+      "python": "def num_rescue_boats(people: list[int], limit: int) -> int:\n    people.sort()\n    result = 0\n    left, right = 0, len(people) - 1\n    while left <= right:\n        result += 1\n        if people[left] + people[right] <= limit:\n            left += 1\n        right -= 1\n    return result\n",
+      "cpp": "int numRescueBoats(std::vector<int>& people, int limit) {\n    std::stable_sort(people.begin(), people.end());\n    int result = 0;\n    int left = 0, right = (int)people.size() - 1;\n    while (left <= right) {\n        result++;\n        if (people[left] + people[right] <= limit)\n            left++;\n        right--;\n    }\n    return result;\n}\n",
+      "rust": "fn num_rescue_boats(people: &mut [i32], limit: i32) -> i32 {\n    people.sort();\n    let mut result = 0;\n    let mut left: usize = 0;\n    let mut right = people.len() as isize - 1;\n    while (left as isize) <= right {\n        result += 1;\n        if people[left] + people[right as usize] <= limit {\n            left += 1;\n        }\n        right -= 1;\n    }\n    result\n}\n"
+    }
   }
 ]
