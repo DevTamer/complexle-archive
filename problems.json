@@ -1818,5 +1818,19 @@
       "cpp": "int numRescueBoats(std::vector<int>& people, int limit) {\n    std::stable_sort(people.begin(), people.end());\n    int result = 0;\n    int left = 0, right = (int)people.size() - 1;\n    while (left <= right) {\n        result++;\n        if (people[left] + people[right] <= limit)\n            left++;\n        right--;\n    }\n    return result;\n}\n",
       "rust": "fn num_rescue_boats(people: &mut [i32], limit: i32) -> i32 {\n    people.sort();\n    let mut result = 0;\n    let mut left: usize = 0;\n    let mut right = people.len() as isize - 1;\n    while (left as isize) <= right {\n        result += 1;\n        if people[left] + people[right as usize] <= limit {\n            left += 1;\n        }\n        right -= 1;\n    }\n    result\n}\n"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Capacity To Ship Packages Within D Days",
+    "category": "binary search",
+    "time_complexity": "O(n log S)",
+    "space_complexity": "O(1)",
+    "explanation": "The dominant cost is the binary search over capacities from max(weights) to sum(weights), where n is the number of packages and S is the total weight. Each step calls possible(mid), which scans all n weights once, and the search range halves each time, so it takes about log S steps, giving O(n log S). You might be tempted by O(n log n), but the binary search runs over the range of weight values, not over the indices of the array, so its step count depends on S rather than n. Space is O(1) because only a few counters and bounds are stored, with no extra arrays or recursion.",
+    "source_url": "https://github.com/kamyu104/LeetCode-Solutions/blob/master/Python/capacity-to-ship-packages-within-d-days.py",
+    "implementations": {
+      "python": "def ship_within_days(weights: list[int], days: int) -> int:\n    def possible(mid: int) -> bool:\n        result, curr = 1, 0\n        for w in weights:\n            if curr + w > mid:\n                result += 1\n                curr = 0\n            curr += w\n        return result <= days\n\n    left, right = max(weights), sum(weights)\n    while left <= right:\n        mid = left + (right - left) // 2\n        if possible(mid):\n            right = mid - 1\n        else:\n            left = mid + 1\n    return left",
+      "cpp": "bool possible(const std::vector<int>& weights, int days, int mid) {\n    int result = 1, curr = 0;\n    for (int w : weights) {\n        if (curr + w > mid) {\n            result++;\n            curr = 0;\n        }\n        curr += w;\n    }\n    return result <= days;\n}\n\nint shipWithinDays(std::vector<int>& weights, int days) {\n    int left = *std::max_element(weights.begin(), weights.end());\n    int right = std::accumulate(weights.begin(), weights.end(), 0);\n    while (left <= right) {\n        int mid = left + (right - left) / 2;\n        if (possible(weights, days, mid))\n            right = mid - 1;\n        else\n            left = mid + 1;\n    }\n    return left;\n}",
+      "rust": "fn possible(weights: &[i32], days: i32, mid: i32) -> bool {\n    let mut result = 1;\n    let mut curr = 0;\n    for &w in weights {\n        if curr + w > mid {\n            result += 1;\n            curr = 0;\n        }\n        curr += w;\n    }\n    result <= days\n}\n\nfn ship_within_days(weights: &[i32], days: i32) -> i32 {\n    let mut left = *weights.iter().max().unwrap();\n    let mut right: i32 = weights.iter().sum();\n    while left <= right {\n        let mid = left + (right - left) / 2;\n        if possible(weights, days, mid) {\n            right = mid - 1;\n        } else {\n            left = mid + 1;\n        }\n    }\n    left\n}"
+    }
   }
 ]
