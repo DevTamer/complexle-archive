@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**131 puzzles** archived, from 2026-06-01 to 2026-11-29.
+**132 puzzles** archived, from 2026-06-01 to 2026-11-30.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-11-30 | [Permutation in String](problems/2026-11-30-permutation-in-string.md) | sliding window | `O(n + m)` | `O(1)` |
 | 2026-11-29 | [Capacity To Ship Packages Within D Days](problems/2026-11-29-capacity-to-ship-packages-within-d-days.md) | binary search | `O(n log S)` | `O(1)` |
 | 2026-11-28 | [Boats to Save People](problems/2026-11-28-boats-to-save-people.md) | two pointers | `O(n log n)` | `O(n)` |
 | 2026-11-27 | [Asteroid Collision](problems/2026-11-27-asteroid-collision.md) | stack | `O(n)` | `O(n)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-03 | [Largest Rectangle in Histogram](problems/2026-11-03-largest-rectangle-in-histogram.md) | stack | `O(n)` | `O(n)` |
 | 2026-11-02 | [Remove All Adjacent Duplicates In String](problems/2026-11-02-remove-all-adjacent-duplicates-in-string.md) | stack | `O(n)` | `O(n)` |
 | 2026-11-01 | [Last Stone Weight](problems/2026-11-01-last-stone-weight.md) | heap | `O(n log n)` | `O(n)` |
-| 2026-10-31 | [Task Scheduler](problems/2026-10-31-task-scheduler.md) | heap | `O(n)` | `O(n)` |
 
 ## License & attribution
 
