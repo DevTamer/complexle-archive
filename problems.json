@@ -1860,5 +1860,19 @@
       "cpp": "std::vector<int> findAnagrams(const std::string& s, const std::string& p) {\n    std::vector<int> result;\n    std::vector<int> cnts(26, 0);\n    for (char c : p)\n        cnts[c - 'a']++;\n\n    int left = 0;\n    int n = s.size();\n    for (int right = 0; right < n; right++) {\n        cnts[s[right] - 'a']--;\n        while (left <= right && cnts[s[right] - 'a'] < 0) {\n            cnts[s[left] - 'a']++;\n            left++;\n        }\n        if (right - left + 1 == (int)p.size())\n            result.push_back(left);\n    }\n    return result;\n}\n",
       "rust": "fn find_anagrams(s: &str, p: &str) -> Vec<usize> {\n    let sb = s.as_bytes();\n    let mut result = Vec::new();\n    let mut cnts = [0i32; 26];\n    for &c in p.as_bytes() {\n        cnts[(c - b'a') as usize] += 1;\n    }\n\n    let mut left = 0;\n    for right in 0..sb.len() {\n        cnts[(sb[right] - b'a') as usize] -= 1;\n        while left <= right && cnts[(sb[right] - b'a') as usize] < 0 {\n            cnts[(sb[left] - b'a') as usize] += 1;\n            left += 1;\n        }\n        if right + 1 - left == p.len() {\n            result.push(left);\n        }\n    }\n    result\n}\n"
     }
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Next Permutation",
+    "category": "arrays",
+    "time_complexity": "O(n)",
+    "space_complexity": "O(1)",
+    "explanation": "The cost comes from three passes over the list, each running one after the other: the backward scan to find the pivot k, the backward scan to find the swap partner, and the two-pointer loop that reverses the suffix. Each pass touches every element at most once, and none of the loops is nested inside another, so the total work is a constant multiple of n, giving O(n). The early-exit nums.reverse() branch is also linear. You might be tempted by O(n²) because there are several loops, but they add together rather than multiply, and the swap search breaks as soon as it finds a match. Space is O(1) because all changes happen in place, using only a few index variables.",
+    "source_url": "https://github.com/kamyu104/LeetCode-Solutions/blob/master/Python/next-permutation.py",
+    "implementations": {
+      "python": "def next_permutation(nums: list[int]) -> None:\n    n = len(nums)\n    k = -1\n    for i in range(n - 2, -1, -1):\n        if nums[i] < nums[i + 1]:\n            k = i\n            break\n    if k == -1:\n        nums.reverse()\n        return\n    for i in range(n - 1, k, -1):\n        if nums[i] > nums[k]:\n            nums[k], nums[i] = nums[i], nums[k]\n            break\n    left, right = k + 1, n - 1\n    while left < right:\n        nums[left], nums[right] = nums[right], nums[left]\n        left += 1\n        right -= 1\n",
+      "cpp": "void nextPermutation(std::vector<int>& nums) {\n    int n = nums.size();\n    int pivot = -1;\n    for (int i = n - 2; i >= 0; i--) {\n        if (nums[i] < nums[i + 1]) {\n            pivot = i;\n            break;\n        }\n    }\n    if (pivot == -1) {\n        std::reverse(nums.begin(), nums.end());\n        return;\n    }\n    for (int i = n - 1; i > pivot; i--) {\n        if (nums[i] > nums[pivot]) {\n            std::swap(nums[i], nums[pivot]);\n            break;\n        }\n    }\n    std::reverse(nums.begin() + pivot + 1, nums.end());\n}\n",
+      "rust": "fn next_permutation(nums: &mut [i32]) {\n    let n = nums.len();\n    if n < 2 {\n        return;\n    }\n    let mut pivot: Option<usize> = None;\n    for i in (0..n - 1).rev() {\n        if nums[i] < nums[i + 1] {\n            pivot = Some(i);\n            break;\n        }\n    }\n    let k = match pivot {\n        Some(k) => k,\n        None => {\n            nums.reverse();\n            return;\n        }\n    };\n    for i in ((k + 1)..n).rev() {\n        if nums[i] > nums[k] {\n            nums.swap(i, k);\n            break;\n        }\n    }\n    nums[k + 1..].reverse();\n}\n"
+    }
   }
 ]
