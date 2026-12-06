@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**136 puzzles** archived, from 2026-06-01 to 2026-12-04.
+**137 puzzles** archived, from 2026-06-01 to 2026-12-05.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-05 | [Flatten Binary Tree to Linked List](problems/2026-12-05-flatten-binary-tree-to-linked-list.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-04 | [Balanced Binary Tree](problems/2026-12-04-balanced-binary-tree.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-03 | [Count Good Nodes in Binary Tree](problems/2026-12-03-count-good-nodes-in-binary-tree.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-02 | [Next Permutation](problems/2026-12-02-next-permutation.md) | arrays | `O(n)` | `O(1)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-08 | [Add Two Numbers](problems/2026-11-08-add-two-numbers.md) | linked list | `O(n + m)` | `O(n + m)` |
 | 2026-11-07 | [Remove Duplicate Letters](problems/2026-11-07-remove-duplicate-letters.md) | stack | `O(n)` | `O(n)` |
 | 2026-11-06 | [Next Greater Element I](problems/2026-11-06-next-greater-element-i.md) | stack | `O(n + m)` | `O(n + m)` |
-| 2026-11-05 | [Maximal Rectangle](problems/2026-11-05-maximal-rectangle.md) | stack | `O(m * n)` | `O(n)` |
 
 ## License & attribution
 
