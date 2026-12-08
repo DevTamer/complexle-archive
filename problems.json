@@ -1930,5 +1930,19 @@
       "cpp": "struct Node {\n    int val;\n    Node* left;\n    Node* right;\n    Node* next;\n    Node(int v) : val(v), left(nullptr), right(nullptr), next(nullptr) {}\n};\n\nNode* connect(Node* root) {\n    Node* head = root;\n    while (head) {\n        Node* cur = head;\n        while (cur && cur->left) {\n            cur->left->next = cur->right;\n            if (cur->next)\n                cur->right->next = cur->next->left;\n            cur = cur->next;\n        }\n        head = head->left;\n    }\n    return root;\n}\n",
       "rust": "type Link = Option<Rc<RefCell<TreeNode>>>;\n\nstruct TreeNode {\n    val: i32,\n    left: Link,\n    right: Link,\n    next: Link,\n}\n\nfn connect(root: Link) -> Link {\n    let mut head = root.clone();\n    while let Some(h) = head {\n        let mut cur = Some(h.clone());\n        while let Some(c) = cur {\n            let left = c.borrow().left.clone();\n            let right = c.borrow().right.clone();\n            let Some(l) = left else { break };\n            l.borrow_mut().next = right.clone();\n            let nxt = c.borrow().next.clone();\n            if let Some(n) = &nxt {\n                if let Some(r) = &right {\n                    r.borrow_mut().next = n.borrow().left.clone();\n                }\n            }\n            cur = nxt;\n        }\n        head = h.borrow().left.clone();\n    }\n    root\n}\n"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Same Tree",
+    "category": "tree",
+    "time_complexity": "O(n)",
+    "space_complexity": "O(h)",
+    "explanation": "The dominant cost is the recursive call to is_same_tree, which visits each matching pair of nodes at most once. Every call does constant work (a value comparison and two None checks) before recursing into the left and right children, so the total work grows with the number of nodes n in the smaller tree, giving O(n) time. The extra space comes from the call stack, whose depth equals the tree height h. That depth is O(log n) for a balanced tree but O(n) for a skewed one, so O(h) is the precise bound. You might be tempted by O(log n) space, but that only holds when the tree is balanced, which the code does not guarantee.",
+    "source_url": "https://github.com/kamyu104/LeetCode-Solutions/blob/master/Python/same-tree.py",
+    "implementations": {
+      "python": "class TreeNode:\n    def __init__(self, val: int = 0, left: \"TreeNode | None\" = None, right: \"TreeNode | None\" = None):\n        self.val = val\n        self.left = left\n        self.right = right\n\n\ndef is_same_tree(p: TreeNode | None, q: TreeNode | None) -> bool:\n    if p is None and q is None:\n        return True\n    if p is not None and q is not None:\n        return (p.val == q.val\n                and is_same_tree(p.left, q.left)\n                and is_same_tree(p.right, q.right))\n    return False\n",
+      "cpp": "struct TreeNode {\n    int val;\n    TreeNode* left;\n    TreeNode* right;\n    TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n};\n\nbool isSameTree(TreeNode* p, TreeNode* q) {\n    if (!p && !q)\n        return true;\n    if (p && q)\n        return p->val == q->val &&\n               isSameTree(p->left, q->left) &&\n               isSameTree(p->right, q->right);\n    return false;\n}\n",
+      "rust": "struct TreeNode {\n    val: i32,\n    left: Option<Box<TreeNode>>,\n    right: Option<Box<TreeNode>>,\n}\n\nfn is_same_tree(p: &Option<Box<TreeNode>>, q: &Option<Box<TreeNode>>) -> bool {\n    match (p, q) {\n        (None, None) => true,\n        (Some(a), Some(b)) => {\n            a.val == b.val\n                && is_same_tree(&a.left, &b.left)\n                && is_same_tree(&a.right, &b.right)\n        }\n        _ => false,\n    }\n}\n"
+    }
   }
 ]
