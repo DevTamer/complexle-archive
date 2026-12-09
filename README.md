@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**139 puzzles** archived, from 2026-06-01 to 2026-12-07.
+**140 puzzles** archived, from 2026-06-01 to 2026-12-08.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-08 | [Binary Tree Maximum Path Sum](problems/2026-12-08-binary-tree-maximum-path-sum.md) | tree | `O(n)` | `O(n)` |
 | 2026-12-07 | [Same Tree](problems/2026-12-07-same-tree.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-06 | [Populating Next Right Pointers in Each Node](problems/2026-12-06-populating-next-right-pointers-in-each-node.md) | tree | `O(n)` | `O(1)` |
 | 2026-12-05 | [Flatten Binary Tree to Linked List](problems/2026-12-05-flatten-binary-tree-to-linked-list.md) | tree | `O(n)` | `O(h)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-11 | [Binary Tree Zigzag Level Order Traversal](problems/2026-11-11-binary-tree-zigzag-level-order-traversal.md) | tree | `O(n)` | `O(n)` |
 | 2026-11-10 | [Odd Even Linked List](problems/2026-11-10-odd-even-linked-list.md) | linked list | `O(n)` | `O(1)` |
 | 2026-11-09 | [Copy List with Random Pointer](problems/2026-11-09-copy-list-with-random-pointer.md) | linked list | `O(n)` | `O(n)` |
-| 2026-11-08 | [Add Two Numbers](problems/2026-11-08-add-two-numbers.md) | linked list | `O(n + m)` | `O(n + m)` |
 
 ## License & attribution
 
