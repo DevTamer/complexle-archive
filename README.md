@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**141 puzzles** archived, from 2026-06-01 to 2026-12-09.
+**142 puzzles** archived, from 2026-06-01 to 2026-12-10.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-10 | [Subtree of Another Tree](problems/2026-12-10-subtree-of-another-tree.md) | tree | `O(m * n)` | `O(m + n)` |
 | 2026-12-09 | [Kth Smallest Element in a BST](problems/2026-12-09-kth-smallest-element-in-a-bst.md) | tree | `O(h + k)` | `O(h)` |
 | 2026-12-08 | [Binary Tree Maximum Path Sum](problems/2026-12-08-binary-tree-maximum-path-sum.md) | tree | `O(n)` | `O(n)` |
 | 2026-12-07 | [Same Tree](problems/2026-12-07-same-tree.md) | tree | `O(n)` | `O(h)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-13 | [Add Two Numbers II](problems/2026-11-13-add-two-numbers-ii.md) | linked list | `O(n + m)` | `O(n + m)` |
 | 2026-11-12 | [Binary Tree Inorder Traversal](problems/2026-11-12-binary-tree-inorder-traversal.md) | tree | `O(n)` | `O(n)` |
 | 2026-11-11 | [Binary Tree Zigzag Level Order Traversal](problems/2026-11-11-binary-tree-zigzag-level-order-traversal.md) | tree | `O(n)` | `O(n)` |
-| 2026-11-10 | [Odd Even Linked List](problems/2026-11-10-odd-even-linked-list.md) | linked list | `O(n)` | `O(1)` |
 
 ## License & attribution
 
