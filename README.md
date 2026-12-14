@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**144 puzzles** archived, from 2026-06-01 to 2026-12-12.
+**145 puzzles** archived, from 2026-06-01 to 2026-12-13.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-13 | [Minimum Depth of Binary Tree](problems/2026-12-13-minimum-depth-of-binary-tree.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-12 | [Sum Root to Leaf Numbers](problems/2026-12-12-sum-root-to-leaf-numbers.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-11 | [Binary Tree Paths](problems/2026-12-11-binary-tree-paths.md) | tree | `O(n^2)` | `O(n^2)` |
 | 2026-12-10 | [Subtree of Another Tree](problems/2026-12-10-subtree-of-another-tree.md) | tree | `O(m * n)` | `O(m + n)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-16 | [Ransom Note](problems/2026-11-16-ransom-note.md) | hash map | `O(n + m)` | `O(1)` |
 | 2026-11-15 | [Path Sum](problems/2026-11-15-path-sum.md) | tree | `O(n)` | `O(h)` |
 | 2026-11-14 | [Binary Tree Right Side View](problems/2026-11-14-binary-tree-right-side-view.md) | tree | `O(n)` | `O(h)` |
-| 2026-11-13 | [Add Two Numbers II](problems/2026-11-13-add-two-numbers-ii.md) | linked list | `O(n + m)` | `O(n + m)` |
 
 ## License & attribution
 

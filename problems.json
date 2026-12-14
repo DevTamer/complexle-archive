@@ -2014,5 +2014,19 @@
       "cpp": "struct TreeNode {\n    int val;\n    TreeNode* left;\n    TreeNode* right;\n    TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n};\n\nint sumNumbersRecu(TreeNode* root, int num) {\n    if (root == nullptr)\n        return 0;\n    if (root->left == nullptr && root->right == nullptr)\n        return num * 10 + root->val;\n    return sumNumbersRecu(root->left, num * 10 + root->val) +\n           sumNumbersRecu(root->right, num * 10 + root->val);\n}\n\nint sumNumbers(TreeNode* root) {\n    return sumNumbersRecu(root, 0);\n}\n",
       "rust": "struct TreeNode {\n    val: i32,\n    left: Option<Box<TreeNode>>,\n    right: Option<Box<TreeNode>>,\n}\n\nfn sum_numbers_recu(root: &Option<Box<TreeNode>>, num: i32) -> i32 {\n    match root {\n        None => 0,\n        Some(node) => {\n            if node.left.is_none() && node.right.is_none() {\n                return num * 10 + node.val;\n            }\n            sum_numbers_recu(&node.left, num * 10 + node.val)\n                + sum_numbers_recu(&node.right, num * 10 + node.val)\n        }\n    }\n}\n\nfn sum_numbers(root: &Option<Box<TreeNode>>) -> i32 {\n    sum_numbers_recu(root, 0)\n}\n"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Minimum Depth of Binary Tree",
+    "category": "tree",
+    "time_complexity": "O(n)",
+    "space_complexity": "O(h)",
+    "explanation": "The dominant cost is the recursion, which visits every node in the tree exactly once. Each call does constant work (a couple of checks plus a min or max) and recurses on both children, so in the worst case, such as a balanced tree whose leaves are all at the same depth, you touch all n nodes, giving O(n) time. Extra space comes only from the call stack, which grows as deep as the tree's height h, so it is O(h). That is O(log n) for a balanced tree and O(n) for a skewed one. The tempting O(log n) time answer is wrong because this DFS does not stop at the first leaf it finds; it explores every branch before taking the min.",
+    "source_url": "https://github.com/kamyu104/LeetCode-Solutions/blob/master/Python/minimum-depth-of-binary-tree.py",
+    "implementations": {
+      "python": "class TreeNode:\n    def __init__(self, val: int = 0, left: \"TreeNode | None\" = None, right: \"TreeNode | None\" = None):\n        self.val = val\n        self.left = left\n        self.right = right\n\ndef min_depth(root: TreeNode | None) -> int:\n    if root is None:\n        return 0\n    if root.left and root.right:\n        return min(min_depth(root.left), min_depth(root.right)) + 1\n    return max(min_depth(root.left), min_depth(root.right)) + 1\n",
+      "cpp": "struct TreeNode {\n    int val;\n    TreeNode* left;\n    TreeNode* right;\n    TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n};\n\nint minDepth(TreeNode* root) {\n    if (root == nullptr)\n        return 0;\n    if (root->left && root->right)\n        return std::min(minDepth(root->left), minDepth(root->right)) + 1;\n    return std::max(minDepth(root->left), minDepth(root->right)) + 1;\n}\n",
+      "rust": "struct TreeNode {\n    val: i32,\n    left: Option<Box<TreeNode>>,\n    right: Option<Box<TreeNode>>,\n}\n\nfn min_depth(root: &Option<Box<TreeNode>>) -> i32 {\n    match root {\n        None => 0,\n        Some(node) => {\n            if node.left.is_some() && node.right.is_some() {\n                min(min_depth(&node.left), min_depth(&node.right)) + 1\n            } else {\n                max(min_depth(&node.left), min_depth(&node.right)) + 1\n            }\n        }\n    }\n}\n"
+    }
   }
 ]
