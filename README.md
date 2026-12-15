@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**145 puzzles** archived, from 2026-06-01 to 2026-12-13.
+**146 puzzles** archived, from 2026-06-01 to 2026-12-14.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-14 | [Convert Sorted Array to Binary Search Tree](problems/2026-12-14-convert-sorted-array-to-binary-search-tree.md) | tree | `O(n)` | `O(n)` |
 | 2026-12-13 | [Minimum Depth of Binary Tree](problems/2026-12-13-minimum-depth-of-binary-tree.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-12 | [Sum Root to Leaf Numbers](problems/2026-12-12-sum-root-to-leaf-numbers.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-11 | [Binary Tree Paths](problems/2026-12-11-binary-tree-paths.md) | tree | `O(n^2)` | `O(n^2)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-17 | [Isomorphic Strings](problems/2026-11-17-isomorphic-strings.md) | hash map | `O(n)` | `O(n)` |
 | 2026-11-16 | [Ransom Note](problems/2026-11-16-ransom-note.md) | hash map | `O(n + m)` | `O(1)` |
 | 2026-11-15 | [Path Sum](problems/2026-11-15-path-sum.md) | tree | `O(n)` | `O(h)` |
-| 2026-11-14 | [Binary Tree Right Side View](problems/2026-11-14-binary-tree-right-side-view.md) | tree | `O(n)` | `O(h)` |
 
 ## License & attribution
 
