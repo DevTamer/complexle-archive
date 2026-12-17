@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**147 puzzles** archived, from 2026-06-01 to 2026-12-15.
+**148 puzzles** archived, from 2026-06-01 to 2026-12-16.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-16 | [Maximum Width of Binary Tree](problems/2026-12-16-maximum-width-of-binary-tree.md) | tree | `O(n)` | `O(n)` |
 | 2026-12-15 | [Insert into a Binary Search Tree](problems/2026-12-15-insert-into-a-binary-search-tree.md) | tree | `O(h)` | `O(1)` |
 | 2026-12-14 | [Convert Sorted Array to Binary Search Tree](problems/2026-12-14-convert-sorted-array-to-binary-search-tree.md) | tree | `O(n)` | `O(n)` |
 | 2026-12-13 | [Minimum Depth of Binary Tree](problems/2026-12-13-minimum-depth-of-binary-tree.md) | tree | `O(n)` | `O(h)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-19 | [Subarray Sum Equals K](problems/2026-11-19-subarray-sum-equals-k.md) | hash map | `O(n)` | `O(n)` |
 | 2026-11-18 | [Binary Tree Level Order Traversal](problems/2026-11-18-binary-tree-level-order-traversal.md) | tree | `O(n)` | `O(n)` |
 | 2026-11-17 | [Isomorphic Strings](problems/2026-11-17-isomorphic-strings.md) | hash map | `O(n)` | `O(n)` |
-| 2026-11-16 | [Ransom Note](problems/2026-11-16-ransom-note.md) | hash map | `O(n + m)` | `O(1)` |
 
 ## License & attribution
 
