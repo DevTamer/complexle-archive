@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**149 puzzles** archived, from 2026-06-01 to 2026-12-17.
+**150 puzzles** archived, from 2026-06-01 to 2026-12-18.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-18 | [Average of Levels in Binary Tree](problems/2026-12-18-average-of-levels-in-binary-tree.md) | tree | `O(n)` | `O(n)` |
 | 2026-12-17 | [Lowest Common Ancestor of a Binary Tree](problems/2026-12-17-lowest-common-ancestor-of-a-binary-tree.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-16 | [Maximum Width of Binary Tree](problems/2026-12-16-maximum-width-of-binary-tree.md) | tree | `O(n)` | `O(n)` |
 | 2026-12-15 | [Insert into a Binary Search Tree](problems/2026-12-15-insert-into-a-binary-search-tree.md) | tree | `O(h)` | `O(1)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-21 | [Search a 2D Matrix](problems/2026-11-21-search-a-2d-matrix.md) | binary search | `O(log(m * n))` | `O(1)` |
 | 2026-11-20 | [Koko Eating Bananas](problems/2026-11-20-koko-eating-bananas.md) | binary search | `O(n log m)` | `O(1)` |
 | 2026-11-19 | [Subarray Sum Equals K](problems/2026-11-19-subarray-sum-equals-k.md) | hash map | `O(n)` | `O(n)` |
-| 2026-11-18 | [Binary Tree Level Order Traversal](problems/2026-11-18-binary-tree-level-order-traversal.md) | tree | `O(n)` | `O(n)` |
 
 ## License & attribution
 
