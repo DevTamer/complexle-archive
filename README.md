@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**154 puzzles** archived, from 2026-06-01 to 2026-12-22.
+**155 puzzles** archived, from 2026-06-01 to 2026-12-23.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-23 | [House Robber III](problems/2026-12-23-house-robber-iii.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-22 | [Permutations II](problems/2026-12-22-permutations-ii.md) | backtracking | `O(n * n!)` | `O(n * n!)` |
 | 2026-12-21 | [All Paths From Source to Target](problems/2026-12-21-all-paths-from-source-to-target.md) | backtracking | `O(2^n * n)` | `O(2^n * n)` |
 | 2026-12-20 | [Cousins in Binary Tree](problems/2026-12-20-cousins-in-binary-tree.md) | tree | `O(n)` | `O(h)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-26 | [Contiguous Array](problems/2026-11-26-contiguous-array.md) | hash map | `O(n)` | `O(n)` |
 | 2026-11-25 | [Continuous Subarray Sum](problems/2026-11-25-continuous-subarray-sum.md) | hash map | `O(n)` | `O(min(n, k))` |
 | 2026-11-24 | [Construct Binary Tree from Preorder and Inorder Traversal](problems/2026-11-24-construct-binary-tree-from-preorder-and-inorder-traversal.md) | tree | `O(n)` | `O(n)` |
-| 2026-11-23 | [Middle of the Linked List](problems/2026-11-23-middle-of-the-linked-list.md) | linked list | `O(n)` | `O(1)` |
 
 ## License & attribution
 
