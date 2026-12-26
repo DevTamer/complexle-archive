@@ -15,7 +15,7 @@ Updated daily, automatically, as each puzzle retires.
 - [`problems.json`](problems.json) — the full dataset, one object per puzzle
 - [`problems/`](problems/) — one Markdown page per puzzle, browsable on GitHub
 
-**156 puzzles** archived, from 2026-06-01 to 2026-12-24.
+**157 puzzles** archived, from 2026-06-01 to 2026-12-25.
 
 ## Recent puzzles
 
@@ -24,6 +24,7 @@ Showing the 30 most recent. For the full archive, browse
 
 | Date | Problem | Category | Time | Space |
 |------|---------|----------|------|-------|
+| 2026-12-25 | [Longest Word in Dictionary](problems/2026-12-25-longest-word-in-dictionary.md) | trie | `O(S)` | `O(S)` |
 | 2026-12-24 | [Replace Words](problems/2026-12-24-replace-words.md) | trie | `O(D + S)` | `O(D + S)` |
 | 2026-12-23 | [House Robber III](problems/2026-12-23-house-robber-iii.md) | tree | `O(n)` | `O(h)` |
 | 2026-12-22 | [Permutations II](problems/2026-12-22-permutations-ii.md) | backtracking | `O(n * n!)` | `O(n * n!)` |
@@ -53,7 +54,6 @@ Showing the 30 most recent. For the full archive, browse
 | 2026-11-28 | [Boats to Save People](problems/2026-11-28-boats-to-save-people.md) | two pointers | `O(n log n)` | `O(n)` |
 | 2026-11-27 | [Asteroid Collision](problems/2026-11-27-asteroid-collision.md) | stack | `O(n)` | `O(n)` |
 | 2026-11-26 | [Contiguous Array](problems/2026-11-26-contiguous-array.md) | hash map | `O(n)` | `O(n)` |
-| 2026-11-25 | [Continuous Subarray Sum](problems/2026-11-25-continuous-subarray-sum.md) | hash map | `O(n)` | `O(min(n, k))` |
 
 ## License & attribution
 
